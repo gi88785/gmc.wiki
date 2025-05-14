@@ -56,6 +56,7 @@ cd ~/Desktop/
 git clone https://github.com/gi88785/gmc
 # If you also want to help modify the wiki
 git clone https://github.com/gtbang/gmc.wiki.git
+```
 
 
 
