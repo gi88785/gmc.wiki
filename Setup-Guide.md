@@ -26,7 +26,7 @@ This page documents how to set up the development environment for the **Gilles &
 
 ---
 
-## 📜 Installation Steps (what I did)
+## 📜 Installation Steps
 
 ### 1️⃣ Install Flutter SDK
 
