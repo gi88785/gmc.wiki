@@ -1,10 +1,10 @@
-## 📱💻🎉 GMC App Wiki
+# 🎉 GMC App Wiki
 
 Welcome to the official wiki for the Gilles & Marie Family Calendar **GMC App** — a family event tracker and notifier, built with Flutter.
 
 ---
 
-## 📦 Overview
+## 💻 Overview
 
 A cross-platform app to track important family events (birthdays, baptisms, weddings, etc.) and send local notifications as reminders.
 
