@@ -4,4 +4,4 @@
 -- Ran with Flutter run to test!!
 
 -- Modified the home_page to make the mesage appear centralised on the Windows/Devices
-- Created a model  
+- Created a model directory where i added an event.dart file
