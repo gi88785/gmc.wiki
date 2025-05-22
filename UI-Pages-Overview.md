@@ -5,3 +5,8 @@
 
 -- Modified the home_page to make the mesage appear centralised on the Windows/Devices
 - Created a model directory where i added an event.dart file
+- Build a StatefulWidget called EventsListPage
+- Add a dummy list of events using your Event model
+- Use a ListView to display each event
+- Use a Card widget (or optionally a ListTile) for clean display
+- Super detailed comments so you understand every piece
